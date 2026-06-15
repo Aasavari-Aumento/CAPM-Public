@@ -1,0 +1,20 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+        <!-- <MenuButton id="_IDGenMenuButton" text="File Menu" buttonMode="Split" defaultAction=".onDefaultAction" beforeMenuOpen=".onBeforeMenuOpen">
+			<menu>
+				<Menu id="_IDGenMenu1" itemSelected=".onMenuAction">
+					<MenuItem id="_IDGenMenuItem" icon="sap-icon://show" text="View" />
+					<MenuItem id="_IDGenMenuItem1" icon="sap-icon://delete" text="Delete" />
+					<MenuItem id="_IDGenMenuItem2" icon="sap-icon://edit" text="Edit" />
+                    <MenuItem id="_IDGenMenuItem3" icon="sap-icon://download" text="Download" />
+				</Menu>
+			</menu>
+		</MenuButton> -->
+        <ActionSheet id="actionSheet" title="Actions">
+        <buttons >
+            <Button id="_IDGenButton4" icon="sap-icon://show" text="View" press="onViewPress"/>
+            <Button id="_IDGenButton5" icon="sap-icon://delete" text="Delete" press="onDeletePress"/>
+            <Button id="_IDGenButton3" icon="sap-icon://edit" text="Edit" press="onEditPress"/>
+            <Button id="_IDGenButton6" icon="sap-icon://download" text="Download" press="onDownloadPress"/>
+        </buttons>
+    </ActionSheet>
+    </core:FragmentDefinition>

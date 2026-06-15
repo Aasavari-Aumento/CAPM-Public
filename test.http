@@ -1,0 +1,36 @@
+###
+#
+# Browse Books
+#
+GET http://localhost:4004/odata/v4/catalog/Books
+
+
+### 
+# Browse Books with ID
+GET http://localhost:4004/odata/v4/catalog/Books(1)
+
+### insert a new book
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "ID": 260,
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "price": 10.99,
+  "stock": 1008
+}
+
+### update a book
+PATCH http://localhost:4004/odata/v4/catalog/Books(18)
+Content-Type: application/json  
+
+{
+  "title": "The Great Gatsby - Updated",
+  "price": 12.99,
+  "stock": 1000
+}
+
+### delete a book
+DELETE http://localhost:4004/odata/v4/catalog/Books(19)
+
